@@ -1,0 +1,17 @@
+export const stackItems = [
+  { id: 'aws', title: 'AWS', href: 'https://aws.amazon.com' },
+  { id: 'docker', title: 'Docker', href: 'https://www.docker.com' },
+  { id: 'kubernetes', title: 'Kubernetes', href: 'https://kubernetes.io' },
+  { id: 'terraform', title: 'Terraform', href: 'https://www.terraform.io' },
+  { id: 'linux', title: 'Linux', href: 'https://kernel.org' },
+  { id: 'github-actions', title: 'GitHub Actions', href: 'https://github.com/features/actions' },
+  { id: 'fastapi', title: 'FastAPI', href: 'https://fastapi.tiangolo.com' },
+  { id: 'python', title: 'Python', href: 'https://www.python.org' },
+  { id: 'nginx', title: 'NGINX', href: 'https://nginx.org' },
+  { id: 'bash', title: 'Bash', href: 'https://www.gnu.org/software/bash/' },
+  { id: 'mariadb', title: 'MariaDB', href: 'https://mariadb.org' },
+  { id: 'wordpress', title: 'WordPress', href: 'https://wordpress.org' },
+  { id: 'ollama', title: 'Ollama', href: 'https://ollama.com' },
+  { id: 'prometheus', title: 'Prometheus', href: 'https://prometheus.io' },
+  { id: 'grafana', title: 'Grafana', href: 'https://grafana.com' },
+];
